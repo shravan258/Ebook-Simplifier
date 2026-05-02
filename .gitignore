@@ -1,0 +1,5 @@
+.env
+.venv
+run.txt
+output
+__pycache__
